@@ -1,0 +1,32 @@
+@font-face { font-family: "Nunito"; src: url("nunito_regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("nunito_bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+
+:root {
+  color-scheme: light dark;
+  --bg: #F5F5EE;
+  --card: #FFFFFF;
+  --text: #22301F;
+  --muted: #56654F;
+  --accent: #2E7D32;
+  --line: #E0E3D6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #121712; --card: #1B221B; --text: #E6EDE2; --muted: #A9B8A3; --accent: #A5D6A7; --line: #2C372C; }
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 17px/1.65 "Nunito", system-ui, sans-serif; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--text); text-decoration: none; }
+.brand img { width: 36px; height: 36px; }
+a { color: var(--accent); }
+.hero { text-align: center; padding: 48px 0 24px; }
+.hero img { width: 112px; height: 112px; }
+h1 { font-size: 2rem; line-height: 1.25; margin: 16px 0 8px; }
+h2 { font-size: 1.25rem; line-height: 1.35; margin: 32px 0 8px; }
+.lead, .muted { color: var(--muted); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 22px 14px; margin-top: 16px; }
+.card h2 { margin-top: 16px; }
+footer { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 16px; font-size: .9rem; color: var(--muted); }
