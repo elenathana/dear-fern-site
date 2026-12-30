@@ -30,3 +30,13 @@ h2 { font-size: 1.25rem; line-height: 1.35; margin: 32px 0 8px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 22px 14px; margin-top: 16px; }
 .card h2 { margin-top: 16px; }
 footer { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 16px; font-size: .9rem; color: var(--muted); }
+.badge { display: inline-block; margin: 0; padding: 4px 16px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); font-weight: 700; font-size: .9rem; }
+.facts { color: var(--muted); font-size: .9rem; }
+h3 { font-size: 1rem; margin: 0; }
+.points { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.points li { display: flex; gap: 12px; }
+.points p { margin: 0; color: var(--muted); }
+.points svg { flex: none; width: 28px; height: 28px; fill: none; stroke: var(--accent); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.faq details { border-top: 1px solid var(--line); padding: 10px 0; }
+.faq summary { cursor: pointer; font-weight: 700; }
+.faq details p { margin: 8px 0 0; color: var(--muted); }
